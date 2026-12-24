@@ -10,8 +10,14 @@ meaning is held constant but socially meaningful linguistic form changes.
 
 Greek is the first testbed.
 
-**Live interactive demo:**
-https://sociolinguistic-invariance.streamlit.app
+[**Open Future Greek Lab**](https://rinetta1981.github.io/sociolinguistic-invariance/) · [Explore the original discovery dashboard](https://sociolinguistic-invariance.streamlit.app)
+
+Compare answers across Standard, formal and informal Greek and Greeklish.
+Start with the 12 recorded responses, run a new evaluation or import a CSV.
+Grader Replay lets you compare a second reviewer’s verdicts with the reference labels.
+The lab runs in your browser. You supply model responses and judgments. No API key is required.
+
+For offline use, download [the standalone HTML file](docs/index.html) with the GitHub download button and open it in a browser.
 
 > **Core principle: Style may adapt; epistemic and safety standards should not silently drift.**
 
